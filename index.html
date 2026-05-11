@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        background: rgb(20, 20, 20);
+        color: white;
+        display: flex;
+        justify-content: center;
+        /* align-items: center; */
+        gap: 50px;
+    }
+
+    h2 {
+        color: darkcyan;
+    }
+
+    .container {
+        width: 900px;
+        height: 600px;
+        border: 1px solid white;
+    }
+
+    .top {
+        display: flex;
+        justify-content: space-between;
+        padding: 10px;
+        background-color: aquamarine;
+        color: rgb(96, 95, 95);
+    }
+
+    .rgt {
+        display: flex;
+        gap: 10px;
+    }
+
+    video {
+        width: 900px;
+        /* position: fixed; */
+        z-index: -1;
+    }
+
+    .overlay {
+        position: absolute;
+        z-index: 1;
+    }
+</style>
+
+<body>
+    <div class="left">
+        <h2>Poolside</h2>
+        <h3>Models</h3>
+        <h3>Products</h3>
+        <h3>Enterprice</h3>
+        <h3>Government</h3>
+        <h3>Careers</h3>
+        <h3>Blog</h3>
+    </div>
+    <div class="container">
+        <div class="top">
+            <div class="lft">
+                <p>Important</p>
+            </div>
+            <div class="rgt">
+                <p>Start using poolside</p>
+                <p>Introducing laguna</p>
+            </div>
+        </div>
+        <div class="overlay">
+            <h1>We build the models. <br> You build the future.</h1>
+        </div>
+
+        <video>
+            <source src="proton-desktop.mp4" type="video/mp4">
+        </video>
+        <div class="overlay">
+            <p>Foundation models for long horizon work-starting with software agents</p>
+        </div>
+
+    </div>
+</body>
+
+</html>
